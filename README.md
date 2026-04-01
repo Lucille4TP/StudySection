@@ -1,2 +1,2 @@
 # StudySection
-Need a place to store progress
+Progress will most likely be stored here.
